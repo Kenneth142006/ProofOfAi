@@ -46,9 +46,9 @@ Advantages Over PoW/PoS
 
 Mining Rewards
 
-Mobile devices: 0.0000005 BGC / second
+Mobile devices: N/A
 
-PC devices: 0.000005 BGC / second
+PC devices: N/A
 
 Rewards scale with uptime and assigned agent role.
 
@@ -61,18 +61,6 @@ Register your wallet address.
 Keep your device online with stable internet and power.
 
 Earn rewards automatically as your AI agent contributes to the network.
-
-Roadmap
-
-✅ PoAI protocol design
-
-✅ Miner client (mobile + desktop)
-
-⏳ Advanced AI agent deployment
-
-⏳ Network-wide adaptive optimization
-
-⏳ Integration with iBrid Scan Explorer
 
 License
 
